@@ -13,8 +13,20 @@
 
 
 ## Docker Installation
-    - 
+    - Install docker
+    - Start postgres 
+        - docker run -e POSTGRES_PASSWORD=your_password -d -p 5432:5432 postgres
+    - Build the image 
+        - `docker build -t prisma-docker-image`
+    - Start the image 
+        - `docker run -p 3000:3000 prisma-docker-image`
+     
 
 
 ## Docker Compose installation steps
+
+    - Install docker, docker-compose
+    - Run `docker-compose up`
+
+
 
