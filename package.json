@@ -1,0 +1,19 @@
+{
+  "name": "pg-docker-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build" : "tsc -b",
+    "start" : "node/dist index.js"
+  },
+  
+  "type": "module",
+  "author": "arjun singh",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "express": "^5.3.0",
+    "prisma": "^6.19.3"
+  }
+}
